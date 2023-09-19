@@ -26,7 +26,7 @@ Usage: pcebackup.sh -d <directory location> -b [policydb|trafficdb|sc_data_dump|
     -h SCP remote host
     -p SCP remote destination path
 
-=== Command Examples
+== Command Examples
 ==== To backup policy and traffic database with 5 days retention
   pcebackup.sh -d /pcebackup -b all -r 5
 
