@@ -34,7 +34,7 @@ Usage: pcebackup.sh -d <directory location> -b [policydb|trafficdb|sc_data_dump|
 
 ==== To backup traffic and policy database and copy the files to remote host
   pcebackup.sh -d /pcebackup -b all -u root -h remotehost -p /pcebackup 
-  Note: The ssh key authentication needs to be setup prior to running the script
+Note: The ssh key authentication needs to be setup prior to running the script
 
 
 
