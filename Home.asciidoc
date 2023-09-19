@@ -29,6 +29,16 @@ Usage: pcebackup.sh -d <directory location> -b [policydb|trafficdb|sc_data_dump|
 ==== To backup policy and traffic database with 5 days retention
   pcebackup.sh -d /pcebackup -b all -r 5
 
+==== To backup database only on master database node
+  pcebackup.sh -d /pcebackup -b all -m true
+
+==== To backup traffic and policy database and copy the files to remote host
+  pcebackup.sh -d /pcebackup -b all -u root -h remotehost -p /pcebackup 
+
+___Note: The ssh key authentication needs to be setup prior to running the script
+
+
+
 
 
 
