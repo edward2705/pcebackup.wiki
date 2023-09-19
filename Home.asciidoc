@@ -10,3 +10,19 @@ Usage: pcebackup.sh -d <directory location> -b [policydb|trafficdb|sc_data_dump|
   -m [true|false]
       Backup only on master database node
   -b [policydb|trafficdb|sc_data_dump|all]
+
+  where:
+    policydb => backup policy database
+    trafficdb => backup traffic database
+    sc_data_dump ==> Supercluster data dump
+    all => backup policy and traffic database
+
+  optional: [SCP backup file(s) to remote host]
+    **** SSH key authentication is required ****
+    -i SSH key file.
+     Default is ~/.ssh/id_rsa
+    -u SCP remote user
+    -h SCP remote host
+    -p SCP remote destination path
+
+
