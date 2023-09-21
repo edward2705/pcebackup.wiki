@@ -42,7 +42,7 @@ Usage: pcebackup.sh -d <directory location> -b [policydb|trafficdb|sc_data_dump|
   0 22 * * * /root/scripts/pcebackup.sh -d /pcebackup -r 10 -b policydb > /tmp/pcebackup.sh.out.policydb 2>&1
 
 ==== Setup cronjob to backup trafficdb running daily at 10:30PM 
-  30 22 * * * /root/scripts/pcebackup.sh -d /pcebackup -r 10 -b policydb > /tmp/pcebackup.sh.out.trafficdb 2>&1
+  30 22 * * * /root/scripts/pcebackup.sh -d /pcebackup -r 10 -b trafficdb > /tmp/pcebackup.sh.out.trafficdb 2>&1
 
 ==== Setup cronjob to backup policy and traffic database and copy dump files to remote host 
   00 22 * * * /root/scripts/pcebackup.sh -d /pcebackup -r 10 -b all -u root -h remotehost -p /pcebackup  > /tmp/pcebackup.sh.out 2>&1
